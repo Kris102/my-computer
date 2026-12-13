@@ -34,47 +34,301 @@
 
     <!-- Structured data: tells search engines TOSHIN = Krishank Joy = Kris102 -->
     <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
     {
-      "@context": "https://schema.org",
-      "@graph": [
-        {
-          "@type": "WebSite",
-          "@id": "https://kris102.github.io/#website",
-          "url": "https://kris102.github.io/",
-          "name": "TOSHIN",
-          "alternateName": ["Krishank Joy", "Kris102", "KrisOS"],
-          "inLanguage": "en",
-          "publisher": { "@id": "https://kris102.github.io/#person" }
-        },
-        {
-          "@type": "ProfilePage",
-          "@id": "https://kris102.github.io/#profile",
-          "url": "https://kris102.github.io/",
-          "name": "TOSHIN (Krishank Joy)",
-          "isPartOf": { "@id": "https://kris102.github.io/#website" },
-          "mainEntity": { "@id": "https://kris102.github.io/#person" }
-        },
-        {
-          "@type": "Person",
-          "@id": "https://kris102.github.io/#person",
-          "name": "Krishank Joy",
-          "alternateName": ["TOSHIN", "Toshin", "Kris102", "Krishank", "Krisg102"],
-          "url": "https://kris102.github.io/",
-          "image": "https://kris102.github.io/assets/og-image.jpg",
-          "jobTitle": "Musician and music producer",
-          "description": "Krishank Joy, known as TOSHIN, is an independent R&B singer and producer who releases self-produced songs and covers.",
-          "sameAs": [
-            "https://www.instagram.com/toshinnnn/",
-            "https://soundcloud.com/toshinn",
-            "https://www.youtube.com/c/Kris102",
-            "https://open.spotify.com/user/jgbl6v8aevmg32dcvamkh566f",
-            "https://in.pinterest.com/toshinnnn/",
-            "https://anilist.co/user/Kris102/",
-            "https://github.com/Kris102"
-          ]
-        }
-      ]
+      "@type": "WebSite",
+      "@id": "https://kris102.github.io/#website",
+      "url": "https://kris102.github.io/",
+      "name": "TOSHIN",
+      "alternateName": [
+        "Krishank Joy",
+        "Kris102",
+        "KrisOS"
+      ],
+      "inLanguage": "en",
+      "publisher": {
+        "@id": "https://kris102.github.io/#person"
+      }
+    },
+    {
+      "@type": "ProfilePage",
+      "@id": "https://kris102.github.io/#profile",
+      "url": "https://kris102.github.io/",
+      "name": "TOSHIN (Krishank Joy)",
+      "isPartOf": {
+        "@id": "https://kris102.github.io/#website"
+      },
+      "mainEntity": {
+        "@id": "https://kris102.github.io/#person"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://kris102.github.io/#person",
+      "name": "Krishank Joy",
+      "alternateName": [
+        "TOSHIN",
+        "Toshin",
+        "Kris102",
+        "Krishank",
+        "Krisg102"
+      ],
+      "url": "https://kris102.github.io/",
+      "image": "https://kris102.github.io/assets/og-image.jpg",
+      "jobTitle": "Musician and music producer",
+      "description": "Krishank Joy, known as TOSHIN, is an independent R&B singer and producer who releases self-produced songs and covers.",
+      "sameAs": [
+        "https://music.apple.com/us/artist/kris102/1794864583",
+        "https://www.instagram.com/toshinnnn/",
+        "https://soundcloud.com/toshinn",
+        "https://www.youtube.com/c/Kris102",
+        "https://open.spotify.com/user/jgbl6v8aevmg32dcvamkh566f",
+        "https://in.pinterest.com/toshinnnn/",
+        "https://anilist.co/user/Kris102/",
+        "https://github.com/Kris102"
+      ],
+      "memberOf": {
+        "@id": "https://kris102.github.io/#artist"
+      }
+    },
+    {
+      "@type": "MusicGroup",
+      "@id": "https://kris102.github.io/#artist",
+      "name": "TOSHIN",
+      "alternateName": [
+        "Toshin",
+        "Krishank Joy",
+        "Kris102"
+      ],
+      "url": "https://kris102.github.io/",
+      "image": "https://kris102.github.io/assets/og-image.jpg",
+      "genre": [
+        "R&B",
+        "Hip hop",
+        "Pop"
+      ],
+      "description": "TOSHIN is the solo music project of Indian R&B singer and producer Krishank Joy.",
+      "foundingLocation": {
+        "@type": "Place",
+        "name": "Nainital, India"
+      },
+      "member": {
+        "@id": "https://kris102.github.io/#person"
+      },
+      "sameAs": [
+        "https://music.apple.com/us/artist/kris102/1794864583",
+        "https://www.instagram.com/toshinnnn/",
+        "https://soundcloud.com/toshinn",
+        "https://www.youtube.com/c/Kris102",
+        "https://open.spotify.com/user/jgbl6v8aevmg32dcvamkh566f",
+        "https://in.pinterest.com/toshinnnn/",
+        "https://anilist.co/user/Kris102/",
+        "https://github.com/Kris102"
+      ],
+      "track": {
+        "@type": "ItemList",
+        "numberOfItems": 11,
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "item": {
+              "@type": "MusicRecording",
+              "name": "CHEEN KE 2 BANDAR (feat. Vezz808)",
+              "byArtist": {
+                "@id": "https://kris102.github.io/#artist"
+              },
+              "datePublished": "2025-01-28",
+              "sameAs": "https://music.apple.com/us/artist/kris102/1794864583"
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "item": {
+              "@type": "MusicRecording",
+              "@id": "https://kris102.github.io/#track-1",
+              "name": "Ha Meri Jaane Jaana",
+              "byArtist": {
+                "@id": "https://kris102.github.io/#artist"
+              },
+              "image": "https://kris102.github.io/music/covers/ha_meri_jaane_jaana.jpg",
+              "audio": {
+                "@type": "AudioObject",
+                "contentUrl": "https://kris102.github.io/music/ha_meri_jaane_jaana.mp3",
+                "encodingFormat": "audio/mpeg"
+              }
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "item": {
+              "@type": "MusicRecording",
+              "@id": "https://kris102.github.io/#track-2",
+              "name": "Kawai Hime",
+              "byArtist": {
+                "@id": "https://kris102.github.io/#artist"
+              },
+              "image": "https://kris102.github.io/music/covers/kawai_hime.jpg",
+              "audio": {
+                "@type": "AudioObject",
+                "contentUrl": "https://kris102.github.io/music/kawai_hime.mp3",
+                "encodingFormat": "audio/mpeg"
+              }
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "item": {
+              "@type": "MusicRecording",
+              "@id": "https://kris102.github.io/#track-3",
+              "name": "Call",
+              "byArtist": {
+                "@id": "https://kris102.github.io/#artist"
+              },
+              "image": "https://kris102.github.io/music/covers/call.jpg",
+              "audio": {
+                "@type": "AudioObject",
+                "contentUrl": "https://kris102.github.io/music/call.mp3",
+                "encodingFormat": "audio/mpeg"
+              }
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 5,
+            "item": {
+              "@type": "MusicRecording",
+              "@id": "https://kris102.github.io/#track-4",
+              "name": "Jerkmate",
+              "byArtist": {
+                "@id": "https://kris102.github.io/#artist"
+              },
+              "image": "https://kris102.github.io/music/covers/jerkmate.jpg",
+              "audio": {
+                "@type": "AudioObject",
+                "contentUrl": "https://kris102.github.io/music/jerkmate.mp3",
+                "encodingFormat": "audio/mpeg"
+              }
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 6,
+            "item": {
+              "@type": "MusicRecording",
+              "@id": "https://kris102.github.io/#track-5",
+              "name": "Raghav Femboy Demo1",
+              "byArtist": {
+                "@id": "https://kris102.github.io/#artist"
+              },
+              "image": "https://kris102.github.io/music/covers/raghav_femboy_demo1.jpg",
+              "audio": {
+                "@type": "AudioObject",
+                "contentUrl": "https://kris102.github.io/music/raghav_femboy_demo1.mp3",
+                "encodingFormat": "audio/mpeg"
+              }
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 7,
+            "item": {
+              "@type": "MusicRecording",
+              "@id": "https://kris102.github.io/#track-6",
+              "name": "Selfi",
+              "byArtist": {
+                "@id": "https://kris102.github.io/#artist"
+              },
+              "image": "https://kris102.github.io/music/covers/selfi.jpg",
+              "audio": {
+                "@type": "AudioObject",
+                "contentUrl": "https://kris102.github.io/music/selfi.mp3",
+                "encodingFormat": "audio/mpeg"
+              }
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 8,
+            "item": {
+              "@type": "MusicRecording",
+              "@id": "https://kris102.github.io/#track-7",
+              "name": "Sensitivity",
+              "byArtist": {
+                "@id": "https://kris102.github.io/#artist"
+              },
+              "image": "https://kris102.github.io/music/covers/sensitivity.jpg",
+              "audio": {
+                "@type": "AudioObject",
+                "contentUrl": "https://kris102.github.io/music/sensitivity.mp3",
+                "encodingFormat": "audio/mpeg"
+              }
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 9,
+            "item": {
+              "@type": "MusicRecording",
+              "@id": "https://kris102.github.io/#track-8",
+              "name": "Shaking That Booty",
+              "byArtist": {
+                "@id": "https://kris102.github.io/#artist"
+              },
+              "image": "https://kris102.github.io/music/covers/shaking_that_booty.jpg",
+              "audio": {
+                "@type": "AudioObject",
+                "contentUrl": "https://kris102.github.io/music/shaking_that_booty.mp3",
+                "encodingFormat": "audio/mpeg"
+              }
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 10,
+            "item": {
+              "@type": "MusicRecording",
+              "@id": "https://kris102.github.io/#track-9",
+              "name": "Over And Over L",
+              "byArtist": {
+                "@id": "https://kris102.github.io/#artist"
+              },
+              "image": "https://kris102.github.io/music/covers/over_and_over_l.jpg",
+              "audio": {
+                "@type": "AudioObject",
+                "contentUrl": "https://kris102.github.io/music/over_and_over_l.mp3",
+                "encodingFormat": "audio/mpeg"
+              }
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 11,
+            "item": {
+              "@type": "MusicRecording",
+              "@id": "https://kris102.github.io/#track-10",
+              "name": "She Da Egirl",
+              "byArtist": {
+                "@id": "https://kris102.github.io/#artist"
+              },
+              "image": "https://kris102.github.io/music/covers/she_da_egirl.jpg",
+              "audio": {
+                "@type": "AudioObject",
+                "contentUrl": "https://kris102.github.io/music/she_da_egirl.mp3",
+                "encodingFormat": "audio/mpeg"
+              }
+            }
+          }
+        ]
+      }
     }
+  ]
+}
     </script>
 
     <!-- Google Site Verification -->
