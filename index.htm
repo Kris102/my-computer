@@ -1,31 +1,81 @@
 <!DOCTYPE html>
-<html class="kris-bg">
+<html lang="en" class="kris-bg">
 <head>
     <meta charset="UTF-8">
     <script src="assets/img-fallback.js"></script>
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Kris102 | MY SITE ♡</title>
+    <title>TOSHIN (Krishank Joy) ♡ Music, Covers &amp; Links</title>
+    <link rel="icon" type="image/png" sizes="96x96" href="assets/favicon-96.png">
+    <link rel="icon" type="image/png" sizes="192x192" href="assets/favicon-192.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="assets/favicon-180.png">
 
     <!-- Meta Description & Keywords -->
-    <meta name="description" content="Explore my self-produced music, personal projects, and links to my YouTube channel and social media. クリスです。音楽を制作し、言語と医学を学んでいます。" />
-    <meta name="keywords" content="language learning, lyrics breakdown, Japanese, Nepali, Korean, English, learn with songs, RnB, Indian RnB artist, Krishang, Krishank, Kris102, Krisg102." />
+    <meta name="description" content="TOSHIN is the music of Krishank Joy (Kris102): self-produced R&amp;B songs, covers and demos, plus links to YouTube, SoundCloud, Instagram and Spotify. クリスです。音楽を制作し、言語と医学を学んでいます。" />
+    <meta name="keywords" content="TOSHIN, Toshin music, Krishank Joy, Krishank, Kris102, Krisg102, Krishang, Indian RnB artist, R&amp;B, covers, KrisOS" />
+    <meta name="author" content="Krishank Joy" />
 
     <!-- Link preview (iMessage, WhatsApp, Discord, Instagram, X…) -->
     <link rel="canonical" href="https://kris102.github.io/my-computer/" />
     <meta property="og:type" content="website" />
-    <meta property="og:site_name" content="KrisOS" />
+    <meta property="og:site_name" content="TOSHIN" />
     <meta property="og:url" content="https://kris102.github.io/my-computer/" />
-    <meta property="og:title" content="KrisOS ♡ Kris102 / TOSHIN" />
-    <meta property="og:description" content="Boot up my computer: self-produced music on the CD player, covers, and all my links." />
+    <meta property="og:title" content="TOSHIN (Krishank Joy) ♡ KrisOS" />
+    <meta property="og:description" content="Boot up Krishank Joy's computer: TOSHIN's self-produced music on the CD player, covers, and all the links." />
     <meta property="og:image" content="https://kris102.github.io/my-computer/assets/og-image.jpg" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="749" />
     <meta property="og:image:alt" content="KrisOS: a retro Windows desktop with a CD player, media player and app icons" />
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="KrisOS ♡ Kris102 / TOSHIN" />
-    <meta name="twitter:description" content="Boot up my computer: self-produced music on the CD player, covers, and all my links." />
+    <meta name="twitter:title" content="TOSHIN (Krishank Joy) ♡ KrisOS" />
+    <meta name="twitter:description" content="Boot up Krishank Joy's computer: TOSHIN's self-produced music on the CD player, covers, and all the links." />
     <meta name="twitter:image" content="https://kris102.github.io/my-computer/assets/og-image.jpg" />
     <meta name="theme-color" content="#0a246a" />
+
+
+    <!-- Structured data: tells search engines TOSHIN = Krishank Joy = Kris102 -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "WebSite",
+          "@id": "https://kris102.github.io/my-computer/#website",
+          "url": "https://kris102.github.io/my-computer/",
+          "name": "TOSHIN",
+          "alternateName": ["Krishank Joy", "Kris102", "KrisOS"],
+          "inLanguage": "en",
+          "publisher": { "@id": "https://kris102.github.io/my-computer/#person" }
+        },
+        {
+          "@type": "ProfilePage",
+          "@id": "https://kris102.github.io/my-computer/#profile",
+          "url": "https://kris102.github.io/my-computer/",
+          "name": "TOSHIN (Krishank Joy)",
+          "isPartOf": { "@id": "https://kris102.github.io/my-computer/#website" },
+          "mainEntity": { "@id": "https://kris102.github.io/my-computer/#person" }
+        },
+        {
+          "@type": "Person",
+          "@id": "https://kris102.github.io/my-computer/#person",
+          "name": "Krishank Joy",
+          "alternateName": ["TOSHIN", "Toshin", "Kris102", "Krishank", "Krisg102"],
+          "url": "https://kris102.github.io/my-computer/",
+          "image": "https://kris102.github.io/my-computer/assets/og-image.jpg",
+          "jobTitle": "Musician and music producer",
+          "description": "Krishank Joy, known as TOSHIN, is an independent R&B singer and producer who releases self-produced songs and covers.",
+          "sameAs": [
+            "https://www.instagram.com/toshinnnn/",
+            "https://soundcloud.com/user-808808879",
+            "https://www.youtube.com/c/Kris102",
+            "https://open.spotify.com/user/jgbl6v8aevmg32dcvamkh566f",
+            "https://in.pinterest.com/toshinnnn/",
+            "https://anilist.co/user/Kris102/",
+            "https://github.com/Kris102"
+          ]
+        }
+      ]
+    }
+    </script>
 
     <!-- Google Site Verification -->
     <meta name="google-site-verification" content="np0LDaZw2iqCVVb1-bqIU_jiMa8sNz5fYML4pBBOWqM" />
@@ -52,6 +102,7 @@
 /* start menu sits directly on the taskbar (taskbar is 40px tall) */
 .start-menu { position: fixed; bottom: 40px; }
 
+.sr-only{position:absolute!important;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
 /* taskbar always sits above the icons */
 .taskbar { z-index: 1050; }
 
@@ -616,6 +667,13 @@ body { min-height: 100vh; padding-bottom: 60px; box-sizing: border-box; }
 </head>
 
 <body>
+<!-- Text for search engines and screen readers (visually hidden; the desktop is the visual) -->
+<header class="sr-only">
+  <h1>TOSHIN — Krishank Joy (Kris102)</h1>
+  <p>Welcome to KrisOS, the home page of TOSHIN, the music project of Krishank Joy. Listen to self-produced R&amp;B songs and covers on the CD player, watch videos, and find TOSHIN on
+  <a href="https://www.instagram.com/toshinnnn/">Instagram</a>, <a href="https://soundcloud.com/user-808808879">SoundCloud</a>,
+  <a href="https://www.youtube.com/c/Kris102">YouTube</a> and <a href="https://open.spotify.com/user/jgbl6v8aevmg32dcvamkh566f">Spotify</a>.</p>
+</header>
 <!-- ░░ BOOT SPLASH ░░ -->
 <div id="boot-splash">
   <div class="boot-inner">
